@@ -136,19 +136,60 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
         ]} />
         <AP>
           Each car&apos;s share is split evenly between everyone who washed it, and it is earned when the car is released.
-          Anyone can have their own rate instead of the shop&apos;s. Retiring someone takes them off intake, and past payouts
-          still show them.
+          Anyone can have their own rate instead of the shop&apos;s. Retiring someone takes them off intake, and their past
+          earnings and payments still show them.
         </AP>
         <AP>
-          The payout shows each person&apos;s cars and share for the days you pick, plus any cars nobody was assigned to, so the
-          gap is visible instead of lost. It exports to Excel.
+          <strong>Earnings</strong> shows each person&apos;s cars and share for the days you pick, plus any cars nobody was assigned
+          to, so the gap is visible instead of lost. It exports to Excel.
+        </AP>
+      </>
+    ),
+  },
+  {
+    id: "crew-pay",
+    title: "7. Paying the crew",
+    body: (
+      <>
+        <AP>
+          Record what you hand your crew, and Smapey works out what each person is still owed. Pay daily, weekly or whenever
+          suits your shop, in full or in part.
+        </AP>
+        <AP>
+          The first time, open <strong>Crew</strong> and tap <strong>Set it up</strong> under <strong>Keep track of what you pay the
+          crew</strong>. Pick the day to <strong>Count what the crew earns from</strong>: the day after you last paid them. Anything
+          earned before it counts as already paid.
+        </AP>
+        <AP>
+          The <strong>Pay the crew</strong> card then shows what each person is owed: what they earned on released cars since that
+          day, less pay and vale.
+        </AP>
+        <Bullets items={[
+          <>Tap <strong>Pay</strong> next to a name. The amount owed is filled in; change it to pay part or round it off. Pick how it
+            was paid (<strong>Cash from the drawer</strong>, <strong>Cash, not from the drawer</strong>, GCash, Maya or Bank transfer)
+            and the day it was handed over.</>,
+          <>For a cash advance, tap <strong>Pay</strong> and switch to <strong>Vale (advance)</strong>. It comes off what the person is
+            owed, so their next pay is already less.</>,
+          <>On payday, <strong>Pay everyone</strong> fills in what each person is owed. Change any amount, or untick someone to leave
+            them out.</>,
+          "Tap a name to see their statement: what they earned each day, every payment and vale, and what was left after each.",
+          <>Someone paid more than they have earned shows as <strong>ahead</strong>, and it comes off their next pay.</>,
+        ]} />
+        <AP>
+          Pay marked <strong>Cash from the drawer</strong> goes on that day&apos;s closing by itself, so the drawer count stays right.
+          The other ways are recorded, but the drawer count doesn&apos;t change.
+        </AP>
+        <AP>
+          <strong>Payments</strong> lists every payment and vale for the days you pick, with who recorded it, and exports to Excel. A
+          wrong one is cancelled with a reason: it stays on the list, marked cancelled, and stops counting. Crew pay is pay data,
+          so only the owner and admins see it.
         </AP>
       </>
     ),
   },
   {
     id: "stamp-card",
-    title: "7. The stamp card",
+    title: "8. The stamp card",
     body: (
       <>
         <AP>
@@ -167,7 +208,7 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
   },
   {
     id: "texts",
-    title: "8. Ready texts",
+    title: "9. Ready texts",
     body: (
       <>
         <AP>
@@ -184,7 +225,7 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
   },
   {
     id: "closing",
-    title: "9. Expenses and closing the day",
+    title: "10. Expenses and closing the day",
     body: (
       <>
         <AP>
@@ -195,7 +236,7 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
         <Bullets items={[
           <><strong>Opening cash</strong> - what was in the drawer at the start.</>,
           <><strong>Cash taken</strong> - cash paid for cars released today.</>,
-          <><strong>Expenses</strong> paid from the drawer, and <strong>Crew pay from the drawer</strong> if the crew was paid out of this cash.</>,
+          <><strong>Expenses</strong> paid from the drawer, and <strong>Crew pay from the drawer</strong>: filled in from crew pay recorded as Cash from the drawer, or typed in if you don&apos;t record crew pay.</>,
           <><strong>Should be in the drawer</strong> - the opening cash plus cash taken, less what came out.</>,
         ]} />
         <AP>
@@ -205,15 +246,20 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
           notice with the result.
         </AP>
         <AP>
-          A closed day is locked: cars can&apos;t be added, paid or released on it, and its expenses can&apos;t change. The owner or
-          an admin can reopen it and must say why. The earlier closing stays on record, under <strong>Reopened closings</strong>.
+          If you pay the crew at closing, the owner or an admin can tap <strong>Pay the crew from this drawer</strong> under Crew pay
+          from the drawer. It fills in what each person is owed, and the pay goes on that day&apos;s closing.
+        </AP>
+        <AP>
+          A closed day is locked: cars can&apos;t be added, paid or released on it, and its expenses and the crew pay taken from its
+          drawer can&apos;t change. The owner or an admin can reopen it and must say why. The earlier closing stays on record,
+          under <strong>Reopened closings</strong>.
         </AP>
       </>
     ),
   },
   {
     id: "numbers",
-    title: "10. The dashboard and analytics",
+    title: "11. The dashboard and analytics",
     body: (
       <>
         <AP>
