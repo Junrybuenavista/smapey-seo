@@ -21,8 +21,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
       desc: "Create professional invoices, track payments, and get paid faster.",
     },
     pages: [
-      { path: "/invoice/sales-invoice-philippines", title: "Sales Invoice (Philippines)", desc: "What a sales invoice is, why the cash/charge/billing labels change nothing, and how to compute the VAT." },
-      { path: "/invoice/sales-invoice-sample", title: "Sales Invoice Sample (Philippines)", desc: "A filled-in VAT sales invoice with every required element, and a walkthrough of how to fill one up." },
+      { path: "/invoice/sales-invoice-philippines", title: "Sales Invoice (Philippines)", desc: "A filled-in sales invoice sample, why the cash/charge/billing labels change nothing, and how to compute the VAT." },
       { path: "/invoice/official-receipt-philippines", title: "Official Receipt (Philippines)", desc: "What an official receipt is for after RR 7-2024, a correct sample, and the input-tax statement it must carry." },
       { path: "/invoice/sales-invoice-vs-official-receipt-philippines", title: "Sales Invoice vs Official Receipt (Philippines)", desc: "What RA 11976 and RR 7-2024 changed, what must be on a valid invoice, and where the costly mistakes are." },
       { path: "/invoice/how-it-works", title: "How It Works", desc: "See how Smapey Invoice fits into your daily billing workflow." },
@@ -43,7 +42,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
       { path: "/invoice/invoicing-software-for-contractors", title: "Invoicing Software for Contractors", desc: "Job-based invoicing for independent contractors." },
       { path: "/invoice/invoicing-software-for-plumbers", title: "Invoicing Software for Plumbers", desc: "Fast on-site invoicing for plumbing businesses." },
       { path: "/invoice/electrician-invoicing-software", title: "Electrician Invoicing Software", desc: "Invoicing for electricians - labor, parts, and service calls." },
-      { path: "/invoice/hvac-invoicing-software", title: "HVAC Invoicing Software", desc: "Invoicing built for HVAC installation and maintenance jobs." },
       { path: "/invoice/invoicing-software-for-auto-repair", title: "Auto Repair Invoicing Software", desc: "Invoicing for auto shops - parts, labor, and customer history." },
       { path: "/invoice/invoice-software-for-construction", title: "Construction Invoice Software", desc: "Progress billing and job costing for construction projects." },
       { path: "/invoice/legal-billing-software", title: "Legal Billing Software", desc: "Time tracking and billing for law firms and solo attorneys." },
@@ -65,10 +63,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     },
     pages: [
       { path: "/booking/guide", title: "Booking Software Guide", desc: "How appointment scheduling software works and what to look for." },
-      { path: "/booking/salon-booking-software", title: "Salon Booking Software", desc: "Appointment booking, stylist assignment, and deposits for salons." },
-      { path: "/booking/salon-appointment-scheduling-software", title: "Salon Appointment Scheduling Software", desc: "Multi-stylist scheduling, working hours, and deposit tracking." },
-      { path: "/booking/nail-salon-booking-software", title: "Nail Salon Booking Software", desc: "Booking and technician assignment built for nail salons." },
-      { path: "/booking/clinic-appointment-scheduling-software", title: "Clinic Appointment Scheduling Software", desc: "Patient appointments, provider availability, and reminders for clinics." },
     ],
   },
 
@@ -207,7 +201,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/salon", title: "Salon Management App", desc: "Manage appointments, clients, and your public booking page." },
     pages: [
       { path: "/salon/guide", title: "Salon App Guide", desc: "How salon management software works end-to-end." },
-      { path: "/salon/salon-management-app", title: "Salon Management App", desc: "The all-in-one app to manage your salon appointments, clients, and services." },
       { path: "/salon/beauty-salon-management-app", title: "Beauty Salon Management App", desc: "Built for beauty salons - appointments, staff, and client history in one place." },
       { path: "/salon/nail-salon-management-app", title: "Nail Salon Management App", desc: "Appointment scheduling and client management for nail salons." },
       { path: "/salon/salon-appointment-manager-app", title: "Salon Appointment Manager App", desc: "Schedule, track, and manage all your salon appointments from one dashboard." },
@@ -221,8 +214,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     pages: [
       { path: "/massage/guide", title: "Massage App Guide", desc: "How massage and spa management software works end-to-end." },
       { path: "/massage/massage-booking-app", title: "Massage Booking App", desc: "A simple booking app for massage businesses - therapists, services, and a branded booking page." },
-      { path: "/massage/book-a-massage-app", title: "Book a Massage App", desc: "Let your clients book a massage online - pick a therapist, time, and confirm with a deposit." },
-      { path: "/massage/massage-book-app", title: "Massage Book App", desc: "Replace your paper appointment book with a digital massage book that runs in the cloud." },
       { path: "/massage/spa-management-app", title: "Spa Management App", desc: "Run your spa (treatments, therapists, deposits, and analytics) from one clean dashboard." },
       { path: "/massage/massage-therapist-booking-app", title: "Massage Therapist Booking App", desc: "Per-therapist booking with specialties, schedules, and client requests." },
     ],
@@ -233,11 +224,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/airbnb", title: "Airbnb Management Software", desc: "Manage rental properties, guests, and reservations from one clean dashboard." },
     pages: [
       { path: "/airbnb/guide", title: "Airbnb Management Guide", desc: "How to manage your short-term rental properties with software - end to end." },
-      { path: "/airbnb/airbnb-management-software", title: "Airbnb Management Software", desc: "All-in-one software to run your short-term rental - properties, guests, reservations, and revenue." },
-      { path: "/airbnb/airbnb-property-management-software", title: "Airbnb Property Management Software", desc: "Track every property, guest, and booking from a single dashboard with no double-bookings." },
       { path: "/airbnb/best-airbnb-management-software", title: "Best Airbnb Management Software", desc: "What makes the best Airbnb management software - and why independent hosts choose Smapey." },
-      { path: "/airbnb/airbnb-management-software-features", title: "Airbnb Management Software Features", desc: "A full breakdown of the features your rental management software should include." },
-      { path: "/airbnb/airbnb-cleaning-management-software", title: "Airbnb Cleaning Management Software", desc: "Track turnovers, log cleanings, and keep every property guest-ready between stays." },
     ],
   },
 
@@ -246,11 +233,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/lending", title: "Lending Management Software", desc: "Run your own lending business - borrowers, loans, amortization, and collections from one dashboard." },
     pages: [
       { path: "/lending/guide", title: "Lending Software Guide", desc: "How to run a lending business with software - borrowers, loans, schedules, and collections end to end." },
-      { path: "/lending/loan-app-philippines", title: "Loan App Philippines", desc: "The loan app for lenders in the Philippines - issue loans, track payments, and manage borrowers." },
-      { path: "/lending/best-loan-app-philippines", title: "Best Loan App Philippines", desc: "What makes the best loan app for Philippine lenders - and why lending businesses choose Smapey." },
       { path: "/lending/lending-money-apps-philippines", title: "Lending Money Apps Philippines", desc: "The lending money app for Filipino lenders to issue loans and track repayments with ease." },
-      { path: "/lending/legit-loan-app-philippines", title: "Legit Loan App Philippines", desc: "A legit, professional loan management app for registered lending businesses in the Philippines." },
-      { path: "/lending/online-lending-apps-philippines", title: "Online Lending Apps Philippines", desc: "Run your online lending business in the Philippines - borrowers, amortization, and collections online." },
     ],
   },
 
@@ -259,11 +242,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/store", title: "Inventory & POS Manager", desc: "Track stock, ring up sales on a tap-to-add POS, manage suppliers, and monitor daily revenue - everything a small retail store needs in one dashboard." },
     pages: [
       { path: "/store/guide",                                          title: "Store Manager Guide",                          desc: "How to add products, set up suppliers, ring up sales on the POS, and track daily revenue end to end." },
-      { path: "/store/inventory-management-system",                    title: "Inventory Management System",                  desc: "A free inventory management system for small stores - stock tracking, low stock alerts, POS, and analytics." },
-      { path: "/store/inventory-management-systems",                   title: "Inventory Management Systems",                 desc: "What inventory management systems do and why Smapey is the right fit for small retailers." },
-      { path: "/store/inventory-management-system-philippines",        title: "Inventory Management System Philippines",      desc: "Free inventory management system for Philippine sari-sari stores, retail shops, and mini groceries." },
-      { path: "/store/free-inventory-management-system",               title: "Free Inventory Management System",             desc: "Permanently free inventory management - 50 products, 200 sales per month, full POS included." },
-      { path: "/store/inventory-management-system-examples",           title: "Inventory Management System Examples",         desc: "Real-world examples of how sari-sari stores, boutiques, and hardware shops use inventory management systems." },
     ],
   },
 
@@ -276,9 +254,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     },
     pages: [
       { path: "/clinic/guide", title: "Clinic Manager Guide", desc: "Step-by-step guide to setting up doctors, booking appointments, and running the live queue board." },
-      { path: "/clinic/dental-clinic-management-system", title: "Dental Clinic Management System", desc: "Manage dental appointments, assign dentists, and track your patient queue without complex software." },
       { path: "/clinic/clinic-appointment-management-system", title: "Clinic Appointment Management System", desc: "Book, confirm, queue, and complete clinic appointments - every status tracked in one system." },
-      { path: "/clinic/clinic-information-management-system", title: "Clinic Information Management System", desc: "Patient records, doctor profiles, appointment history, and analytics - organized and secure." },
       { path: "/clinic/clinic-management-system-thesis", title: "Clinic Management System Thesis", desc: "Thesis guide covering key modules, data models, and system architecture for a clinic management system." },
       { path: "/clinic/medical-certificate-template", title: "Medical Certificate Template", desc: "A free printable medical certificate form for clinics and licensed physicians to complete and sign." },
     ],
@@ -293,8 +269,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     },
     pages: [
       { path: "/vet-clinic/guide", title: "Vet Clinic Manager Guide", desc: "Step-by-step guide to setting up vets, booking appointments, running the queue board, tracking vaccinations, and managing billing." },
-      { path: "/vet-clinic/veterinary-clinic-management-system", title: "Veterinary Clinic Management System", desc: "A complete web-based system for managing vet appointments, pet records, vaccinations, and billing." },
-      { path: "/vet-clinic/veterinary-clinic-and-pet-shop-management-system", title: "Veterinary Clinic & Pet Shop Management System", desc: "One system for your entire pet care operation - vet clinic, grooming, pet shop, and billing." },
       { path: "/vet-clinic/veterinary-clinic-management-system-thesis", title: "Veterinary Clinic Management System Thesis", desc: "Thesis guide covering key modules, database entities, and system architecture for a vet clinic management system." },
       { path: "/vet-clinic/online-veterinary-clinic-management-system", title: "Online Veterinary Clinic Management System", desc: "A cloud-based, browser-accessible vet clinic system - manage pets, appointments, and billing from anywhere." },
       { path: "/vet-clinic/puppy-weight-calculator", title: "Puppy Weight Calculator", desc: "Estimate a puppy's adult weight from its current weight, age, and expected size - with a growth chart for every breed size." },
@@ -325,7 +299,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     },
     pages: [
       { path: "/catering/guide",                                                title: "Catering Manager Guide",                              desc: "Step-by-step guide to packages, recipes, quotations, the event calendar, payment milestones, and staff payouts." },
-      { path: "/catering/catering-management-system",                          title: "Catering Management System",                          desc: "A complete catering management system for Philippine caterers - bookings, quotes, recipes, billing, and staff payouts." },
       { path: "/catering/catering-business-philippines",                       title: "Catering Business Philippines",                       desc: "Running a catering business in the Philippines - quotes, bookings, payments, food costs, and staff from one dashboard." },
       { path: "/catering/how-to-start-a-catering-business-in-the-philippines", title: "How to Start a Catering Business in the Philippines", desc: "Step-by-step guide to starting a catering business in the Philippines - permits, pricing, clients, and operations." },
       { path: "/catering/catering-management-and-billing-system",              title: "Catering Management and Billing System",              desc: "Catering management and billing in one system - quotes, milestone payments, charges, and revenue tracking." },
@@ -352,11 +325,6 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/restaurant", title: "Food Ordering Manager", desc: "Manage your menu, orders, kitchen queue, and daily sales - everything a small restaurant or café needs in one dashboard." },
     pages: [
       { path: "/restaurant/guide", title: "Restaurant Software Guide", desc: "How restaurant management software works - menu setup, order flow, kitchen view, and daily reporting end to end." },
-      { path: "/restaurant/restaurant-management-software", title: "Restaurant Management Software", desc: "All-in-one software to run your restaurant - menu, orders, kitchen queue, and sales summary in one clean dashboard." },
-      { path: "/restaurant/food-ordering-system", title: "Food Ordering System", desc: "A simple food ordering system for small restaurants and cafés - dine-in, take-out, and QR phone ordering." },
-      { path: "/restaurant/restaurant-pos-system", title: "Restaurant POS System", desc: "A lightweight POS system for restaurants that handles orders, payments, and daily sales without the enterprise price tag." },
-      { path: "/restaurant/online-ordering-system", title: "Online Ordering System for Restaurants", desc: "Let customers order online via a QR code or link - no third-party app, no commission fees, just direct orders." },
-      { path: "/restaurant/free-restaurant-management-software", title: "Free Restaurant Management Software", desc: "Run your restaurant on a free plan - menu builder, order tracking, and sales summary at no cost." },
       { path: "/restaurant/food-cost-calculator", title: "Food Cost Calculator", desc: "Free recipe costing tool - convert units automatically, account for trim waste, and get your food cost percentage and menu price." },
       { path: "/restaurant/how-to-calculate-food-cost", title: "How to Calculate Food Cost", desc: "The food cost formula worked through a real recipe end to end - unit conversion, trim waste, and why theoretical and actual food cost differ." },
       { path: "/restaurant/food-cost-percentage-calculator", title: "Food Cost Percentage Calculator", desc: "Turn cost per portion and menu price into a food cost percentage, gross profit, and the band a kitchen like yours should sit in." },

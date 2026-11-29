@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next"
 import fs from "fs"
 import path from "path"
+import { isRetiredSlug } from "@/lib/blog"
 
 // Fallback: regenerate every 24h in case the on-demand webhook ever misses
 export const revalidate = 86400
@@ -63,10 +64,14 @@ async function getPublishedBlogSlugs(): Promise<{ slug: string; publishedAt: str
     })
     if (!res.ok) return []
     const data = await res.json()
-    return (data.posts || []).map((p: any) => ({
-      slug: p.slug,
-      publishedAt: p.publishedAt || p.createdAt,
-    }))
+    // Retired posts redirect (next.config.js); a sitemap must only list URLs
+    // that answer 200, or Google spends crawls on redirects.
+    return (data.posts || [])
+      .filter((p: any) => !isRetiredSlug(p.slug))
+      .map((p: any) => ({
+        slug: p.slug,
+        publishedAt: p.publishedAt || p.createdAt,
+      }))
   } catch {
     return []
   }

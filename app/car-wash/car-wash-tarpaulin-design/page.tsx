@@ -18,7 +18,7 @@ const MUTED = "#54514c"
 const display = { fontFamily: "'Hanken Grotesk', system-ui, sans-serif" }
 const TITLE = "Free Car Wash Tarpaulin Design Maker: Price List Tarpaulin | Smapey"
 const DESCRIPTION =
-  "Free car wash tarpaulin design maker. Type your prices by vehicle size, add your logo, pick 2×3, 3×4 ft or A4, and download a print-ready price list tarpaulin. For car wash and motor wash shops. No sign-up."
+  "Free car wash tarpaulin maker: type your prices by vehicle size, add your logo, pick 2×3, 3×4 ft or A4, and download a print-ready price list. No sign-up."
 
 export const metadata = buildMetadata({ title: TITLE, description: DESCRIPTION, path: PATH })
 

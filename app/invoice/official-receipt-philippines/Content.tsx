@@ -130,10 +130,9 @@ export default function Content() {
           </AP>
           <AP>
             What changes is what goes on the face of it: there is no 12% VAT line to separate out, and the invoice
-            should be marked as non-VAT so nobody mistakes the total for a VAT-inclusive figure. A filled example of
-            the non-VAT variant is on the{" "}
-            <Link href="/invoice/sales-invoice-sample" className="underline">sales invoice sample</Link>{" "}
-            page.
+            should be marked as non-VAT so nobody mistakes the total for a VAT-inclusive figure. The{" "}
+            <Link href="/invoice/sales-invoice-philippines#sample" className="underline">sales invoice sample</Link>{" "}
+            shows a filled VAT invoice and exactly what comes off it for the non-VAT version.
           </AP>
 
           <AH2>The three mistakes that come up most</AH2>

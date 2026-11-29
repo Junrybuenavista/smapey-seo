@@ -1,0 +1,96 @@
+{
+  "note": "Software landing pages folded into their product page on 29 Nov 2026. Each `from` path 301s to `to` (next.config.js). Figures are Search Console, last 16 months, unless stated. Same move as the four car rental software pages in October (595af27).",
+  "groups": [
+    {
+      "to": "/restaurant",
+      "reason": "Five copies of the restaurant page: 78-80% of their text is the hub's, word for word. Zero clicks between them in 16 months.",
+      "from": [
+        "/restaurant/restaurant-management-software",
+        "/restaurant/food-ordering-system",
+        "/restaurant/restaurant-pos-system",
+        "/restaurant/online-ordering-system",
+        "/restaurant/free-restaurant-management-software"
+      ]
+    },
+    {
+      "to": "/store",
+      "reason": "Five copies of the store page (83-86% the hub's text). Five clicks between them in 16 months; Google had parked inventory-management-system-philippines as a duplicate and declined to index two others.",
+      "from": [
+        "/store/inventory-management-system",
+        "/store/inventory-management-systems",
+        "/store/inventory-management-system-philippines",
+        "/store/free-inventory-management-system",
+        "/store/inventory-management-system-examples"
+      ]
+    },
+    {
+      "to": "/lending",
+      "reason": "Copies of the lending page (86-88% the hub's text). Three clicks between them in 16 months. lending-money-apps-philippines stays: it earns (8 clicks, position 6.9).",
+      "from": [
+        "/lending/loan-app-philippines",
+        "/lending/best-loan-app-philippines",
+        "/lending/legit-loan-app-philippines",
+        "/lending/online-lending-apps-philippines"
+      ]
+    },
+    {
+      "to": "/airbnb",
+      "reason": "Zero clicks in 16 months; Google declined to index three and filed the fourth as a duplicate. best-airbnb-management-software stays (indexed).",
+      "from": [
+        "/airbnb/airbnb-management-software",
+        "/airbnb/airbnb-property-management-software",
+        "/airbnb/airbnb-management-software-features",
+        "/airbnb/airbnb-cleaning-management-software"
+      ]
+    },
+    {
+      "to": "/booking",
+      "reason": "One click between them in 16 months. Google declined to index three; salon-booking-software was never shown in search at all. The booking page covers salons, nail salons and clinics.",
+      "from": [
+        "/booking/salon-booking-software",
+        "/booking/salon-appointment-scheduling-software",
+        "/booking/nail-salon-booking-software",
+        "/booking/clinic-appointment-scheduling-software"
+      ]
+    },
+    {
+      "to": "/salon",
+      "reason": "Google declined to index it; zero clicks in 16 months.",
+      "from": ["/salon/salon-management-app"]
+    },
+    {
+      "to": "/vet-clinic",
+      "reason": "Google declined to index both; one click between them in 16 months.",
+      "from": [
+        "/vet-clinic/veterinary-clinic-management-system",
+        "/vet-clinic/veterinary-clinic-and-pet-shop-management-system"
+      ]
+    },
+    {
+      "to": "/clinic",
+      "reason": "Google declined to index both; zero clicks in 16 months. The clinic page covers dental clinics and patient records.",
+      "from": [
+        "/clinic/dental-clinic-management-system",
+        "/clinic/clinic-information-management-system"
+      ]
+    },
+    {
+      "to": "/massage",
+      "reason": "Google declined to index both; zero clicks in 16 months.",
+      "from": [
+        "/massage/massage-book-app",
+        "/massage/book-a-massage-app"
+      ]
+    },
+    {
+      "to": "/catering",
+      "reason": "Google declined to index it; one click in 16 months.",
+      "from": ["/catering/catering-management-system"]
+    },
+    {
+      "to": "/invoice/invoicing-software-for-contractors",
+      "reason": "Google declined to index it; no clicks. Sent to the contractors page rather than the invoice hub, which never mentions HVAC or trades.",
+      "from": ["/invoice/hvac-invoicing-software"]
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+const retiredBlogPosts = require("./lib/retired-blog-posts.json")
+const foldedPages = require("./lib/folded-pages.json")
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -67,6 +70,14 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // The invoice learning hub lived at the root before the /invoice/*
+        // move. Search Console still had the old path in its 404 report
+        // (last crawled 16 Sep 2026).
+        source: "/learning-hub",
+        destination: "/invoice/learning-hub",
+        permanent: true,
+      },
+      {
         // The sample page moved to a fresh URL to escape a stuck verdict.
         //
         // Google called the old path "Duplicate without user-selected
@@ -80,8 +91,19 @@ const nextConfig = {
         // sample` - 5,400 searches a month, the biggest term in the cluster -
         // is currently served by no page at all. The shorter slug also matches
         // that term more closely than the -philippines one did.
+        //
+        // Update, 29 Nov 2026: the fresh URL got the same "duplicate" verdict
+        // on its first crawl, and Google kept showing the pillar for "sales
+        // invoice sample philippines" instead. Two URLs, same verdict: Google
+        // reads the sample and the pillar as one answer. The sample now lives
+        // on the pillar, and both old URLs go straight there (no chain).
         source: "/invoice/sales-invoice-sample-philippines",
-        destination: "/invoice/sales-invoice-sample",
+        destination: "/invoice/sales-invoice-philippines",
+        permanent: true,
+      },
+      {
+        source: "/invoice/sales-invoice-sample",
+        destination: "/invoice/sales-invoice-philippines",
         permanent: true,
       },
 
@@ -104,6 +126,35 @@ const nextConfig = {
       { source: "/car-rental/car-rental-booking-software", destination: "/car-rental", permanent: true },
       { source: "/car-rental/car-rental-management-software", destination: "/car-rental", permanent: true },
       { source: "/car-rental/car-rental-software-for-small-business", destination: "/car-rental", permanent: true },
+
+      // ── Software pages folded into their product page ──
+      //
+      // The car rental fold above, applied to the rest of the site. By late
+      // November Search Console listed 45 pages as "Crawled - currently not
+      // indexed", up from about 18 in October, and most were software pages
+      // like these: either near-copies of their hub (restaurant, store,
+      // lending, 78-88% the same text) or pages Google read and chose not to
+      // index. None earned more than a handful of clicks in 16 months. Each
+      // group, with its figures, is in lib/folded-pages.json.
+      ...foldedPages.groups.flatMap((g) =>
+        g.from.map((source) => ({ source, destination: g.to, permanent: true }))
+      ),
+
+      // ── Retired blog posts ──
+      //
+      // 42 of the 60 posts were published on one day in July 2026, and several
+      // covered the same topic two or three times in different words. Google
+      // then split its attention between them: by November the water
+      // refilling guide had lost most of its impressions to two posts on the
+      // same question that almost nobody clicked. Each duplicate now points
+      // at the one page that should answer it, and posts that earned no
+      // impressions at all in eight weeks point at their product page. The
+      // list, with the reason for each, is in lib/retired-blog-posts.json.
+      ...retiredBlogPosts.posts.map((p) => ({
+        source: `/blog/${p.slug}`,
+        destination: p.to,
+        permanent: true,
+      })),
     ]
   },
 }

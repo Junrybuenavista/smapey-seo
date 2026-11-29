@@ -11,7 +11,7 @@ import { SIZES, percentGrown } from "./growth"
 const PATH = "/vet-clinic/puppy-weight-calculator"
 const TITLE = "Puppy Weight Calculator - How Big Will My Puppy Get? | Smapey"
 const DESCRIPTION =
-  "Free puppy weight calculator. Enter your puppy's current weight, age, and expected size to estimate its adult weight, how far through growing it is, and what to expect month by month."
+  "Free puppy weight calculator: enter your puppy's current weight, age and expected size to estimate its adult weight and what to expect month by month."
 
 const INK = "#161616"
 const BLUE = "#2f6bff"

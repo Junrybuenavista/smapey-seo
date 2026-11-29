@@ -9,6 +9,7 @@ import BlogRelated from "@/components/blog/BlogRelated"
 import { siloContextFromPost } from "@/lib/silo"
 import { breadcrumbSchema } from "@/lib/seo"
 import { extractToc } from "@/lib/toc"
+import { pointLinksAtLiveUrls } from "@/lib/blog"
 
 const API = process.env.NEXT_PUBLIC_API_URL
 const SITE = "https://smapey.com"
@@ -91,7 +92,9 @@ export default async function Page({ params }: { params: { slug: string } }) {
   // follow parentPage rather than the URL, and the sibling and upward modules
   // render from the graph so they cannot rot as the library grows.
   const silo = siloContextFromPost(post)
-  const { toc, html: contentWithIds } = extractToc(post.content)
+  // Links into pages that have since been folded or retired go straight to
+  // where those pages redirect, instead of hopping through the 301.
+  const { toc, html: contentWithIds } = extractToc(pointLinksAtLiveUrls(post.content))
 
   const jsonLd: Record<string, unknown>[] = [
     {

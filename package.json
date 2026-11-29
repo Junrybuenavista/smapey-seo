@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "check:silo": "node scripts/check-silo.mjs",
-    "check:drafts": "node scripts/check-drafts.mjs"
+    "check:drafts": "node scripts/check-drafts.mjs",
+    "check:meta": "node scripts/check-meta.mjs"
   },
   "dependencies": {
     "@sparticuz/chromium-min": "^143.0.4",

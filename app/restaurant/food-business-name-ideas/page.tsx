@@ -6,7 +6,7 @@ import { NAME_COUNT } from "./names"
 
 const PATH = "/restaurant/food-business-name-ideas"
 const TITLE = `Food Business Name Ideas: ${NAME_COUNT} Catchy and Filipino Names | Smapey`
-const DESCRIPTION = `${NAME_COUNT} food business name ideas for the Philippines: carinderia and silog, street food carts, bakery, milk tea, homemade and bigasan names, with every Filipino word explained, plus menu group names, taglines, and how to check a name is free with the DTI.`
+const DESCRIPTION = `${NAME_COUNT} food business name ideas for the Philippines: carinderia, silog, street food cart, bakery, milk tea and bigasan names, plus taglines and a DTI name check.`
 
 export const metadata = buildMetadata({
   title: TITLE,

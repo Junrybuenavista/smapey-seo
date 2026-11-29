@@ -5,7 +5,7 @@ import { FAQS } from "./faqs"
 
 const PATH = "/barbershop/barbershop-design-ideas-philippines"
 const TITLE = "Barbershop Design Ideas & Floor Plans (Philippines) | Smapey"
-const DESCRIPTION = "Barbershop design ideas for a small Philippine shop: floor plans for 2, 3 and 5 chairs drawn to scale, the DOH layout rules, and where the renovation money goes, from chairs and mirrors to lighting and floors."
+const DESCRIPTION = "Barbershop design ideas for small Philippine shops: floor plans for 2, 3 and 5 chairs drawn to scale, the DOH layout rules, and where renovation money goes."
 
 export const metadata = buildMetadata({
   title: TITLE,

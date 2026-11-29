@@ -10,7 +10,7 @@ import { FAQS } from "./faqs"
 
 const PATH = "/salon"
 const TITLE = "Salon Management App | Appointment & Client Software | Smapey SalonOS"
-const DESCRIPTION = "Smapey SalonOS is a salon management app for small salons and beauty studios. Book appointments, manage clients, publish a public booking page, and track revenue. Free plan available."
+const DESCRIPTION = "Smapey SalonOS is a salon management app for small salons: book appointments, manage clients, share a public booking page and track revenue. Free plan."
 
 export const metadata = buildMetadata({
   title: TITLE,

@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/school-desk/tutor-philippines"
-const TITLE = "Tutor in the Philippines: How to Start & Grow a Tutoring Business (2026)"
-const DESCRIPTION = "Becoming a tutor in the Philippines, how to find students, set your rates, run sessions, and get paid. Plus the free software that tracks your students, tuition, and schedule."
+const TITLE = "Tutor in the Philippines: How to Start a Tutoring Business | Smapey"
+const DESCRIPTION = "How to become a tutor in the Philippines: find students, set your rates, run sessions and get paid, plus free software to track students, tuition and schedules."
 
 export const metadata = buildMetadata({
   title: TITLE,

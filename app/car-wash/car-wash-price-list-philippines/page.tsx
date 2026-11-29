@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/car-wash/car-wash-price-list-philippines"
-const TITLE = "Car Wash Price List Philippines: Typical Prices by Vehicle Size | Smapey"
-const DESCRIPTION = "Typical car wash prices in the Philippines by vehicle size: wash, wash and vacuum, wax, engine wash, interior detailing and motor wash, averaged from published shop price lists, with sources."
+const TITLE = "Car Wash Price List Philippines: Prices by Vehicle Size | Smapey"
+const DESCRIPTION = "Typical car wash prices in the Philippines by vehicle size: wash, vacuum, wax, engine wash, interior detailing and motor wash, from published shop price lists."
 
 export const metadata = buildMetadata({
   title: TITLE,

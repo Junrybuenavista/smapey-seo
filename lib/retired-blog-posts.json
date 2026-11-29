@@ -1,0 +1,105 @@
+{
+  "note": "Blog posts retired from smapey.com. Each slug 301s to `to` (next.config.js), and is left out of the sitemap and every server-rendered list of posts (lib/blog.ts, app/sitemap.ts), even while the CMS still has it published. Unpublish them in the blog admin too, so the interactive grid on /blog stops showing them.",
+  "posts": [
+    {
+      "slug": "starting-a-water-refilling-station-in-the-philippines",
+      "to": "/water-refilling/how-to-start-water-refilling-station-business-philippines",
+      "reason": "Same topic as the sourced guide. In Nov 2026 Google showed this post instead of the guide (guide fell 236 -> 67 impressions in 28 days) and almost nobody clicked it (0.2%)."
+    },
+    {
+      "slug": "water-refilling-station-business-guide-for-filipinos",
+      "to": "/water-refilling/how-to-start-water-refilling-station-business-philippines",
+      "reason": "Same topic as the sourced guide; 404 impressions and 1 click in the 28 days to 27 Nov 2026."
+    },
+    {
+      "slug": "how-to-start-an-airbnb-business-in-the-philippines",
+      "to": "/blog/how-to-start-airbnb-business-in-the-philippines",
+      "reason": "Third post on starting an Airbnb in the Philippines; no impressions in 56 days. Kept the one Google already shows."
+    },
+    {
+      "slug": "start-and-grow-your-airbnb-business-in-the-philippines",
+      "to": "/blog/how-to-start-airbnb-business-in-the-philippines",
+      "reason": "Same topic as the kept Airbnb post."
+    },
+    {
+      "slug": "laundry-shop-software-vs-manual-logbook-which-is-best",
+      "to": "/blog/laundry-shop-software-vs-manual-logbook-which-is-better",
+      "reason": "Same question as its twin, published the same day."
+    },
+    {
+      "slug": "crafting-a-restaurant-business-plan-example-for-success",
+      "to": "/blog/crafting-a-restaurant-business-plan-for-filipino-entrepreneurs",
+      "reason": "Same topic; the kept post is the one ranking for restaurant business plan in the philippines."
+    },
+    {
+      "slug": "boost-your-sari-sari-store-success-with-practical-tips",
+      "to": "/blog/sari-sari-store-philippines-tips-for-successful-management",
+      "reason": "Same generic tips (inventory, pricing, suppliers, technology) as the kept post, which earns the clicks."
+    },
+    {
+      "slug": "boost-your-sari-sari-store-with-the-right-products",
+      "to": "/blog/sari-sari-store-philippines-tips-for-successful-management",
+      "reason": "Same outline as the kept post under a product-picking title."
+    },
+    {
+      "slug": "how-to-put-up-a-tutorial-center-in-the-philippines",
+      "to": "/school-desk/how-to-start-tutorial-center-philippines",
+      "reason": "Same topic as the tutorial center guide, which now also says put up in its description."
+    },
+    {
+      "slug": "how-to-start-a-tutorial-center-in-the-philippines",
+      "to": "/school-desk/how-to-start-tutorial-center-philippines",
+      "reason": "Same topic as the tutorial center guide."
+    },
+    {
+      "slug": "gym-management-software-complete-guide-for-2026",
+      "to": "/gym",
+      "reason": "One of nine gym-software posts from 25 May 2026; no Google impressions in the 56 days to 27 Nov 2026."
+    },
+    {
+      "slug": "best-gym-management-software-features-comparison",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "free-gym-management-software-cost-effective-solutions-for-small-gyms",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "how-much-does-gym-management-software-cost-full-pricing-guide",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "gym-membership-management-create-plans-that-work",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "software-for-gym-management-how-to-choose-the-right-solution",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "gym-fitness-management-software-for-growing-brands",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "gym-management-software-features-that-actually-matter",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "gym-member-management-tracking-retention-strategies",
+      "to": "/gym",
+      "reason": "Gym-software post with no impressions in 56 days."
+    },
+    {
+      "slug": "optimizing-your-medical-clinic-with-smapey",
+      "to": "/clinic",
+      "reason": "Product post with no impressions in 56 days; the clinic page covers it."
+    }
+  ]
+}

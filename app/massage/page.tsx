@@ -12,7 +12,7 @@ import { postsForHub } from "@/lib/blog"
 
 const PATH = "/massage"
 const TITLE = "Massage & Spa Management App | Booking & Therapist Software | Smapey"
-const DESCRIPTION = "Smapey Massage & Spa is a management app for massage businesses and wellness clinics. Book sessions, manage therapists and clients, publish a public booking page, and track revenue. Free plan available."
+const DESCRIPTION = "A management app for massage and spa businesses: book sessions, manage therapists and clients, share a public booking page and track revenue. Free plan."
 
 export const metadata = buildMetadata({
   title: TITLE,

@@ -6,7 +6,7 @@ import { NAME_COUNT } from "./names"
 
 const PATH = "/car-wash/car-wash-name-ideas"
 const TITLE = `Car Wash Name Ideas: ${NAME_COUNT} Catchy, Unique and Filipino Names | Smapey`
-const DESCRIPTION = `${NAME_COUNT} car wash name ideas: classic, catchy, Filipino and Taglish, motor wash, detailing and mobile names, plus package names, taglines, and how to check a name is free with the DTI.`
+const DESCRIPTION = `${NAME_COUNT} car wash name ideas: catchy, funny, Filipino and Taglish, motor wash, detailing and mobile names, plus package names, taglines and a DTI name check.`
 
 export const metadata = buildMetadata({
   title: TITLE,

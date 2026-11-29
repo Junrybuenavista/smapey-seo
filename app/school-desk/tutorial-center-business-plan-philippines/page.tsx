@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/school-desk/tutorial-center-business-plan-philippines"
-const TITLE = "Tutorial Center Business Plan Philippines (Free Sample & Template 2026)"
-const DESCRIPTION = "A sample tutorial center business plan for the Philippines, executive summary, market, services, pricing, costs, marketing, and operations. Plus the free software to run it day to day."
+const TITLE = "Tutorial Center Business Plan Philippines (Free Sample) | Smapey"
+const DESCRIPTION = "A sample tutorial center business plan for the Philippines: executive summary, market, services, pricing, costs, marketing and operations. Free to copy."
 
 export const metadata = buildMetadata({
   title: TITLE,

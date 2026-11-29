@@ -9,7 +9,7 @@ import FoodCostPercentage from "./FoodCostPercentage"
 const PATH = "/restaurant/food-cost-percentage-calculator"
 const TITLE = "Food Cost Percentage Calculator - Free | Smapey"
 const DESCRIPTION =
-  "Free food cost percentage calculator. Enter cost per portion and menu price to get your food cost percentage, gross profit, and margin - with the healthy band for each. No sign-up."
+  "Free food cost percentage calculator: enter cost per portion and menu price to get your food cost %, gross profit and margin, with the healthy range for each."
 
 const INK = "#161616"
 const BLUE = "#2f6bff"

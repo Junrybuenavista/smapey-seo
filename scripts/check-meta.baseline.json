@@ -1,0 +1,229 @@
+{
+  "note": "Pages already over the title/description limits. They may not get longer; remove them by fixing them. Regenerate with: node scripts/check-meta.mjs --update-baseline",
+  "pages": {
+    "/airbnb": {
+      "title": 46,
+      "description": 181
+    },
+    "/airbnb/best-airbnb-management-software": {
+      "title": 53,
+      "description": 174
+    },
+    "/airbnb/guide": {
+      "title": 47,
+      "description": 180
+    },
+    "/auto-repair-shop-software-philippines": {
+      "title": 68,
+      "description": 207
+    },
+    "/barbershop": {
+      "title": 40,
+      "description": 188
+    },
+    "/barbershop/guide": {
+      "title": 58,
+      "description": 198
+    },
+    "/boarding-house/bed-space-and-room-management": {
+      "title": 49,
+      "description": 161
+    },
+    "/boarding-house/boarding-house-business-philippines": {
+      "title": 46,
+      "description": 192
+    },
+    "/boarding-house/boarding-house-business-plan-sample-philippines": {
+      "title": 63,
+      "description": 174
+    },
+    "/boarding-house/boarding-house-management-and-billing-system": {
+      "title": 47,
+      "description": 186
+    },
+    "/boarding-house/boarding-house-occupancy-tracking": {
+      "title": 38,
+      "description": 189
+    },
+    "/boarding-house/boarding-house-utility-billing": {
+      "title": 40,
+      "description": 178
+    },
+    "/boarding-house/guide": {
+      "title": 63,
+      "description": 211
+    },
+    "/boarding-house/roi-calculator": {
+      "title": 29,
+      "description": 177
+    },
+    "/booking": {
+      "title": 50,
+      "description": 162
+    },
+    "/car-rental/car-rental-agreement-template": {
+      "title": 47,
+      "description": 172
+    },
+    "/car-rental/guide": {
+      "title": 56,
+      "description": 172
+    },
+    "/car-wash/guide": {
+      "title": 50,
+      "description": 198
+    },
+    "/catering": {
+      "title": 61,
+      "description": 154
+    },
+    "/catering/catering-management-and-billing-system": {
+      "title": 69,
+      "description": 160
+    },
+    "/catering/how-to-start-a-catering-business-in-the-philippines": {
+      "title": 51,
+      "description": 179
+    },
+    "/clinic": {
+      "title": 49,
+      "description": 184
+    },
+    "/clinic/clinic-appointment-management-system": {
+      "title": 43,
+      "description": 166
+    },
+    "/clinic/clinic-management-system-thesis": {
+      "title": 72,
+      "description": 166
+    },
+    "/clinic/medical-certificate-template": {
+      "title": 58,
+      "description": 197
+    },
+    "/essay/ai-essay-grader-for-teachers": {
+      "title": 52,
+      "description": 168
+    },
+    "/essay/free-ai-essay-grader-for-teachers": {
+      "title": 50,
+      "description": 167
+    },
+    "/essay/grade-my-essay-ai": {
+      "title": 49,
+      "description": 164
+    },
+    "/gym": {
+      "title": 42,
+      "description": 163
+    },
+    "/invoice/invoicing-software-for-auto-repair": {
+      "title": 45,
+      "description": 204
+    },
+    "/laundry/laundry-business-franchise-philippines": {
+      "title": 56,
+      "description": 213
+    },
+    "/lending/guide": {
+      "title": 37,
+      "description": 175
+    },
+    "/lending/lending-money-apps-philippines": {
+      "title": 44,
+      "description": 174
+    },
+    "/massage/guide": {
+      "title": 38,
+      "description": 181
+    },
+    "/massage/massage-booking-app": {
+      "title": 59,
+      "description": 176
+    },
+    "/massage/massage-therapist-booking-app": {
+      "title": 49,
+      "description": 175
+    },
+    "/massage/spa-management-app": {
+      "title": 55,
+      "description": 176
+    },
+    "/motorcycle-repair-shop-software-philippines": {
+      "title": 74,
+      "description": 213
+    },
+    "/repair-shop-software/auto-repair-estimate-template": {
+      "title": 47,
+      "description": 164
+    },
+    "/repair-shop-software/guide": {
+      "title": 53,
+      "description": 212
+    },
+    "/restaurant/food-cost-calculator": {
+      "title": 47,
+      "description": 181
+    },
+    "/restaurant/how-to-calculate-food-cost": {
+      "title": 50,
+      "description": 190
+    },
+    "/restaurant/menu-price-calculator": {
+      "title": 50,
+      "description": 172
+    },
+    "/salon/beauty-salon-management-app": {
+      "title": 56,
+      "description": 168
+    },
+    "/salon/guide": {
+      "title": 41,
+      "description": 168
+    },
+    "/salon/nail-salon-management-app": {
+      "title": 57,
+      "description": 163
+    },
+    "/school-desk": {
+      "title": 55,
+      "description": 195
+    },
+    "/school-desk/guide": {
+      "title": 61,
+      "description": 224
+    },
+    "/school-desk/tutorial-center-philippines": {
+      "title": 65,
+      "description": 205
+    },
+    "/store": {
+      "title": 47,
+      "description": 197
+    },
+    "/store/guide": {
+      "title": 44,
+      "description": 191
+    },
+    "/vet-clinic/guide": {
+      "title": 65,
+      "description": 176
+    },
+    "/vet-clinic/online-veterinary-clinic-management-system": {
+      "title": 72,
+      "description": 176
+    },
+    "/vet-clinic/veterinary-clinic-management-system-thesis": {
+      "title": 78,
+      "description": 179
+    },
+    "/water-refilling/guide": {
+      "title": 64,
+      "description": 205
+    },
+    "/water-refilling/water-refilling-station-business-package-philippines": {
+      "title": 76,
+      "description": 198
+    }
+  }
+}

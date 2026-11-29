@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/water-refilling/business-plan-for-water-refilling-station-philippines"
-const TITLE = "Business Plan for a Water Refilling Station Philippines (Free Sample Outline)"
-const DESCRIPTION = "A sample business plan for a water refilling station in the Philippines, executive summary, market, pricing, startup costs, operations, marketing, and financials. Free outline you can copy."
+const TITLE = "Water Refilling Station Business Plan Philippines (Sample) | Smapey"
+const DESCRIPTION = "A sample water refilling station business plan for the Philippines: summary, market, pricing, startup costs, operations, marketing and financials. Free outline."
 
 export const metadata = buildMetadata({
   title: TITLE,

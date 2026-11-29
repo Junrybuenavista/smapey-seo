@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/car-wash/car-wash-business-plan-philippines"
-const TITLE = "Car Wash Business Plan Philippines: Sample, Template and Break-Even Calculator | Smapey"
-const DESCRIPTION = "A car wash business plan sample for the Philippines: what to write in each section, the capacity calculation, a costs worksheet, and a free break-even calculator. With sourced startup costs."
+const TITLE = "Car Wash Business Plan Philippines: Sample & Calculator | Smapey"
+const DESCRIPTION = "A car wash business plan sample for the Philippines: what goes in each section, the capacity math, a costs worksheet and a free break-even calculator."
 
 export const metadata = buildMetadata({
   title: TITLE,

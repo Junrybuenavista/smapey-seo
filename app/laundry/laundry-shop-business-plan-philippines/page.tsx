@@ -4,8 +4,8 @@ import Content from "./Content"
 import { FAQS } from "./faqs"
 
 const PATH = "/laundry/laundry-shop-business-plan-philippines"
-const TITLE = "Laundry Shop Business Plan (Philippines): Structure & Numbers | Smapey"
-const DESCRIPTION = "How to write a laundry shop business plan in the Philippines: the sections that matter, the capacity calculation lenders look for, how to build revenue projections, and the break-even arithmetic."
+const TITLE = "Laundry Shop Business Plan Philippines: Structure & Numbers | Smapey"
+const DESCRIPTION = "How to write a laundry shop business plan in the Philippines: the sections that matter, the capacity math lenders look for, revenue projections and break-even."
 
 export const metadata = buildMetadata({
   title: TITLE,

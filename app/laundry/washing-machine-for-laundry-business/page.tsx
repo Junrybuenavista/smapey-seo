@@ -5,7 +5,7 @@ import { FAQS } from "./faqs"
 
 const PATH = "/laundry/washing-machine-for-laundry-business"
 const TITLE = "Washing Machines for a Laundry Business (Philippines) | Smapey"
-const DESCRIPTION = "How to choose and size washing machines for a laundry business in the Philippines: why domestic machines fail, the capacity calculation, why the dryer is the real bottleneck, and what your building must support."
+const DESCRIPTION = "How to choose and size washing machines for a Philippine laundry business: why domestic machines fail, the capacity math, and why the dryer is the bottleneck."
 
 export const metadata = buildMetadata({
   title: TITLE,
