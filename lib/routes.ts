@@ -242,6 +242,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
     hub: { path: "/store", title: "Inventory & POS Manager", desc: "Track stock, ring up sales on a tap-to-add POS, manage suppliers, and monitor daily revenue - everything a small retail store needs in one dashboard." },
     pages: [
       { path: "/store/guide",                                          title: "Store Manager Guide",                          desc: "How to add products, set up suppliers, ring up sales on the POS, and track daily revenue end to end." },
+      { path: "/store/sari-sari-store-name-ideas",                     title: "Sari-Sari Store Name Ideas",                   desc: "Sari-sari store names - family, Filipino, funny, lucky, mini mart and barangay names, plus tarpaulin lines and counter signs." },
     ],
   },
 

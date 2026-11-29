@@ -1,6 +1,23 @@
 {
-  "note": "Software landing pages folded into their product page on 29 Nov 2026. Each `from` path 301s to `to` (next.config.js). Figures are Search Console, last 16 months, unless stated. Same move as the four car rental software pages in October (595af27).",
+  "note": "Pages folded into their product page (most on 29 Nov 2026; the car rental and boarding-house folds are older). Each `from` path 301s to `to` (next.config.js). Figures are Search Console, last 16 months, unless stated. Same move as the four car rental software pages in October (595af27).",
   "groups": [
+    {
+      "to": "/boarding-house",
+      "reason": "The boarding house money page moved up to the cluster root, so the two stop competing for one term. Moved here from next.config.js on 29 Nov so CMS post links to it are rewritten too.",
+      "from": [
+        "/boarding-house/boarding-house-management-system"
+      ]
+    },
+    {
+      "to": "/car-rental",
+      "reason": "Folded 8 Oct 2026 (595af27): four near-identical software spokes (87-89% overlap) with one click between them in 28 days. Moved here from next.config.js on 29 Nov so CMS post links to them are rewritten too.",
+      "from": [
+        "/car-rental/best-car-rental-software",
+        "/car-rental/car-rental-booking-software",
+        "/car-rental/car-rental-management-software",
+        "/car-rental/car-rental-software-for-small-business"
+      ]
+    },
     {
       "to": "/restaurant",
       "reason": "Five copies of the restaurant page: 78-80% of their text is the hub's, word for word. Zero clicks between them in 16 months.",
@@ -56,7 +73,9 @@
     {
       "to": "/salon",
       "reason": "Google declined to index it; zero clicks in 16 months.",
-      "from": ["/salon/salon-management-app"]
+      "from": [
+        "/salon/salon-management-app"
+      ]
     },
     {
       "to": "/vet-clinic",
@@ -85,12 +104,16 @@
     {
       "to": "/catering",
       "reason": "Google declined to index it; one click in 16 months.",
-      "from": ["/catering/catering-management-system"]
+      "from": [
+        "/catering/catering-management-system"
+      ]
     },
     {
       "to": "/invoice/invoicing-software-for-contractors",
       "reason": "Google declined to index it; no clicks. Sent to the contractors page rather than the invoice hub, which never mentions HVAC or trades.",
-      "from": ["/invoice/hvac-invoicing-software"]
+      "from": [
+        "/invoice/hvac-invoicing-software"
+      ]
     }
   ]
 }
