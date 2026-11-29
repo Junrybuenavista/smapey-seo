@@ -100,6 +100,11 @@
       "slug": "optimizing-your-medical-clinic-with-smapey",
       "to": "/clinic",
       "reason": "Product post with no impressions in 56 days; the clinic page covers it."
+    },
+    {
+      "slug": "catering-business-name-ideas-for-filipino-entrepreneurs",
+      "to": "/catering/catering-business-name-ideas",
+      "reason": "General naming advice with no actual names; the catering name-ideas page answers the same search with 80 names. 190 impressions and no clicks in 16 months."
     }
   ]
 }

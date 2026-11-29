@@ -301,6 +301,7 @@ export const CLUSTERS: Record<ClusterKey, RouteCluster> = {
       { path: "/catering/guide",                                                title: "Catering Manager Guide",                              desc: "Step-by-step guide to packages, recipes, quotations, the event calendar, payment milestones, and staff payouts." },
       { path: "/catering/catering-business-philippines",                       title: "Catering Business Philippines",                       desc: "Running a catering business in the Philippines - quotes, bookings, payments, food costs, and staff from one dashboard." },
       { path: "/catering/how-to-start-a-catering-business-in-the-philippines", title: "How to Start a Catering Business in the Philippines", desc: "Step-by-step guide to starting a catering business in the Philippines - permits, pricing, clients, and operations." },
+      { path: "/catering/catering-business-name-ideas",                         title: "Catering Business Name Ideas",                        desc: "Catering business names for the Philippines - elegant, Filipino, party, bilao and packed meal names, plus package names and taglines." },
       { path: "/catering/catering-management-and-billing-system",              title: "Catering Management and Billing System",              desc: "Catering management and billing in one system - quotes, milestone payments, charges, and revenue tracking." },
     ],
   },
