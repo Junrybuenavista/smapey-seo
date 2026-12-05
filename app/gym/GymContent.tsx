@@ -10,6 +10,7 @@ import {
   CalendarCheck,
 } from "lucide-react"
 import { usePricing, type Plan } from "@/lib/usePricing"
+import { usePhPayOption } from "@/lib/usePaymentMethods"
 import InternalLinks from "@/components/InternalLinks"
 import { FAQS } from "./faqs"
 
@@ -646,6 +647,7 @@ function PaymentModal({
   isPhilippines: boolean
   onClose: () => void
 }) {
+  const phPay = usePhPayOption()
   const [step, setStep] = useState<"details" | "payment">("details")
   const [name, setName] = useState("")
   const [email, setEmail] = useState("")
@@ -770,7 +772,7 @@ function PaymentModal({
 
           {step === "payment" && (
             <>
-              {isPhilippines && (
+              {isPhilippines && phPay && (
                 <button
                   onClick={() => checkout("paymongo")}
                   disabled={loading !== null}
@@ -781,8 +783,8 @@ function PaymentModal({
                     <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white"><path d="M3 3h7v7H3zm0 11h7v7H3zm11-11h7v7h-7zm0 11h7v7h-7z"/></svg>
                   </div>
                   <div className="flex-1 text-left">
-                    <p className="text-sm font-bold" style={{ color: INK }}>QR Ph / GCash / Card</p>
-                    <p className="text-xs" style={{ color: "#9a948b" }}>Philippine payment methods</p>
+                    <p className="text-sm font-bold" style={{ color: INK }}>{phPay.title}</p>
+                    <p className="text-xs" style={{ color: "#9a948b" }}>{phPay.subtitle}</p>
                   </div>
                   {loading === "paymongo" ? <Spinner /> : <ChevronRight className="w-4 h-4" style={{ color: INK }} />}
                 </button>

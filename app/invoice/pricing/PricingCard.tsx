@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { Check, Loader2, X, ArrowRight, Zap, ArrowLeft } from "lucide-react"
+import { usePhPayOption } from "@/lib/usePaymentMethods"
 
 interface Props {
   title: string
@@ -27,6 +28,7 @@ export default function PricingCard({
   popular,
   isPhilippines = false,
 }: Props) {
+  const phPay = usePhPayOption()
   const [showModal, setShowModal]   = useState(false)
   const [step, setStep]             = useState<Step>("details")
   const [name, setName]             = useState("")
@@ -318,7 +320,7 @@ export default function PricingCard({
               {step === "payment" && (
                 <>
                   {/* PH users see PayMongo first */}
-                  {isPhilippines && (
+                  {isPhilippines && phPay && (
                     <button
                       onClick={() => checkout("paymongo")}
                       disabled={loading !== null}
@@ -330,8 +332,8 @@ export default function PricingCard({
                         </svg>
                       </div>
                       <div className="flex-1 text-left">
-                        <p className="text-sm font-semibold text-gray-900 group-hover:text-green-700">QR Ph / GCash / Card</p>
-                        <p className="text-xs text-gray-400">Philippine payment methods</p>
+                        <p className="text-sm font-semibold text-gray-900 group-hover:text-green-700">{phPay.title}</p>
+                        <p className="text-xs text-gray-400">{phPay.subtitle}</p>
                       </div>
                       {loading === "paymongo" ? (
                         <Loader2 className="w-4 h-4 animate-spin text-gray-400" />

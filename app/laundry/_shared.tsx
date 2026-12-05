@@ -12,6 +12,7 @@
 import { useState, useEffect, useRef } from "react"
 import { CheckCircle2, ChevronRight, Menu, X, Zap, Shirt } from "lucide-react"
 import { usePricing, type Plan } from "@/lib/usePricing"
+import { usePhPayOption } from "@/lib/usePaymentMethods"
 
 //////////////////////////////////////////////////////
 // CONFIG + LAYERED POP TOKENS
@@ -446,6 +447,7 @@ export function PaymentModal({ plan, isPhilippines, onClose }: {
   plan: { name: string; phpPrice: string; usdPrice: string; period: string; planKey: string; product: string } | null
   isPhilippines: boolean; onClose: () => void
 }) {
+  const phPay = usePhPayOption()
   const [step, setStep] = useState<"details" | "payment">("details")
   const [name, setName] = useState(""); const [email, setEmail] = useState("")
   const [loading, setLoading] = useState<CheckoutMethod | null>(null)
@@ -503,10 +505,10 @@ export function PaymentModal({ plan, isPhilippines, onClose }: {
           )}
           {step === "payment" && (
             <>
-              {isPhilippines && (
+              {isPhilippines && phPay && (
                 <button onClick={() => checkout("paymongo")} disabled={loading !== null} className="w-full flex items-center gap-4 px-5 py-4 border-2 rounded-2xl transition-all group" style={{ borderColor: INK }}>
                   <div className="w-10 h-10 rounded-xl bg-green-600 flex items-center justify-center shrink-0"><svg viewBox="0 0 24 24" className="w-5 h-5 fill-white"><path d="M3 3h7v7H3zm0 11h7v7H3zm11-11h7v7h-7zm0 11h7v7h-7z"/></svg></div>
-                  <div className="flex-1 text-left"><p className="text-sm font-bold" style={{ color: INK }}>QR Ph / GCash / Card</p><p className="text-xs" style={{ color: "#9a948b" }}>Philippine payment methods</p></div>
+                  <div className="flex-1 text-left"><p className="text-sm font-bold" style={{ color: INK }}>{phPay.title}</p><p className="text-xs" style={{ color: "#9a948b" }}>{phPay.subtitle}</p></div>
                   {loading === "paymongo" ? <Spinner /> : <ChevronRight className="w-4 h-4" style={{ color: INK }} />}
                 </button>
               )}
